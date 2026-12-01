@@ -4,7 +4,7 @@
 # ============================================================
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/dollar-productions   # <-- change this line
+  repo: dollarproductions20/dollar-productions
   branch: main
   commit_messages:
     update: "Update {{collection}} “{{slug}}”"
