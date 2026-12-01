@@ -1,0 +1,76 @@
+{
+  "posts": [
+    {
+      "title": "Three days in Hampi with one lens",
+      "slug": "hampi-one-lens",
+      "date": "2026-11-25",
+      "category": "Travel",
+      "read_time": "6 min",
+      "excerpt": "What a 35mm prime teaches you when you can't swap it out.",
+      "cover": "",
+      "placeholder_from": "travel",
+      "draft": false,
+      "body": "*This is a sample post. Open the admin panel, go to Journal and replace it with your own words.*\n\n## What a 35mm prime teaches you when you can't swap it out.\n\nWrite your story here. You can use **bold**, *italics*, lists and add photos from the toolbar.\n\n- First point\n- Second point\n\nThat's it. Hit Save and the site updates in about a minute."
+    },
+    {
+      "title": "Shooting chai steam without a studio",
+      "slug": "chai-steam-no-studio",
+      "date": "2026-11-22",
+      "category": "Photo",
+      "read_time": "3 min",
+      "excerpt": "Backlight, a dark wall and patience.",
+      "cover": "",
+      "placeholder_from": "chai",
+      "draft": false,
+      "body": "*This is a sample post. Open the admin panel, go to Journal and replace it with your own words.*\n\n## Backlight, a dark wall and patience.\n\nWrite your story here. You can use **bold**, *italics*, lists and add photos from the toolbar.\n\n- First point\n- Second point\n\nThat's it. Hit Save and the site updates in about a minute."
+    },
+    {
+      "title": "Why your reel loses people at second four",
+      "slug": "reel-second-four",
+      "date": "2026-11-19",
+      "category": "Video",
+      "read_time": "4 min",
+      "excerpt": "Hooks, cuts and the first frame nobody thinks about.",
+      "cover": "",
+      "placeholder_from": "night",
+      "draft": false,
+      "body": "*This is a sample post. Open the admin panel, go to Journal and replace it with your own words.*\n\n## Hooks, cuts and the first frame nobody thinks about.\n\nWrite your story here. You can use **bold**, *italics*, lists and add photos from the toolbar.\n\n- First point\n- Second point\n\nThat's it. Hit Save and the site updates in about a minute."
+    },
+    {
+      "title": "Scoring a 30-second ad on a laptop",
+      "slug": "scoring-on-a-laptop",
+      "date": "2026-11-16",
+      "category": "Music",
+      "read_time": "5 min",
+      "excerpt": "A free-plugin workflow that still sounds expensive.",
+      "cover": "",
+      "placeholder_from": "people",
+      "draft": false,
+      "body": "*This is a sample post. Open the admin panel, go to Journal and replace it with your own words.*\n\n## A free-plugin workflow that still sounds expensive.\n\nWrite your story here. You can use **bold**, *italics*, lists and add photos from the toolbar.\n\n- First point\n- Second point\n\nThat's it. Hit Save and the site updates in about a minute."
+    },
+    {
+      "title": "Monsoon settings I actually use",
+      "slug": "monsoon-settings",
+      "date": "2026-11-13",
+      "category": "Photo",
+      "read_time": "4 min",
+      "excerpt": "Shutter speeds for rain that looks like rain.",
+      "cover": "",
+      "placeholder_from": "rain",
+      "draft": false,
+      "body": "*This is a sample post. Open the admin panel, go to Journal and replace it with your own words.*\n\n## Shutter speeds for rain that looks like rain.\n\nWrite your story here. You can use **bold**, *italics*, lists and add photos from the toolbar.\n\n- First point\n- Second point\n\nThat's it. Hit Save and the site updates in about a minute."
+    },
+    {
+      "title": "Captions that don't sound like a robot",
+      "slug": "captions-not-robot",
+      "date": "2026-11-10",
+      "category": "Writing",
+      "read_time": "4 min",
+      "excerpt": "Writing for the scroll without the hashtag soup.",
+      "cover": "",
+      "placeholder_from": "streets",
+      "draft": false,
+      "body": "*This is a sample post. Open the admin panel, go to Journal and replace it with your own words.*\n\n## Writing for the scroll without the hashtag soup.\n\nWrite your story here. You can use **bold**, *italics*, lists and add photos from the toolbar.\n\n- First point\n- Second point\n\nThat's it. Hit Save and the site updates in about a minute."
+    }
+  ]
+}

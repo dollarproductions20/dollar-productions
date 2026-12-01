@@ -1,0 +1,34 @@
+{
+  "services": [
+    {
+      "name": "Photography",
+      "text": "Portraits, products, events and travel, edited to one consistent look.",
+      "tag": "Stills"
+    },
+    {
+      "name": "Videography",
+      "text": "Brand films, reels and event coverage, shot and cut in-house.",
+      "tag": "Motion"
+    },
+    {
+      "name": "Music",
+      "text": "Original scores, jingles and sound design for films, ads and reels.",
+      "tag": "Audio"
+    },
+    {
+      "name": "Web design",
+      "text": "Fast, simple websites that look like your brand, built and launched for you.",
+      "tag": "Web"
+    },
+    {
+      "name": "Writing",
+      "text": "Website copy, captions, scripts and blog posts in your voice.",
+      "tag": "Words"
+    },
+    {
+      "name": "Travel",
+      "text": "Destination shoots and travel stories for hotels, cafés and creators.",
+      "tag": "On location"
+    }
+  ]
+}

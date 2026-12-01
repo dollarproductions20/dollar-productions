@@ -1,0 +1,89 @@
+{
+  "title": "Dollar Productions",
+  "description": "Photography, film, music and websites by Suju.",
+  "hero_label": "Photography · Film · Music · Web",
+  "hero_title": "Small moments,",
+  "hero_title_gold": "shot well.",
+  "hero_text": "I'm Suju. I photograph chai stalls, monsoon streets and the people in them, and I make films, music and websites for brands that like that kind of thing.",
+  "hero_photo": "",
+  "hero_caption": "CHAI · 01",
+  "hero_settings": "f/2.8 · 1/125",
+  "cta_title": "Got a project? Let's roll camera.",
+  "cta_button": "Start a project →",
+  "services_title": "Six crafts, one studio",
+  "services_intro": "Each works alone. They work better together, because the photos, the cut and the website all come from the same eye.",
+  "packages": [
+    {
+      "name": "Snapshot",
+      "text": "Half-day photo shoot, 30 edited photos, social-ready crops.",
+      "price": "from ₹15k"
+    },
+    {
+      "name": "Full Frame",
+      "text": "Photo and video day, a 60-second brand film and 3 reels.",
+      "price": "from ₹45k"
+    },
+    {
+      "name": "Launch Kit",
+      "text": "5-page website with photos, a brand film and all the copy.",
+      "price": "from ₹80k"
+    }
+  ],
+  "price_note": "Prices are placeholders until Suju sets the real ones.",
+  "steps": [
+    {
+      "when": "Day 1",
+      "title": "Brief",
+      "text": "A 30-minute call to agree the goal, deadline and budget."
+    },
+    {
+      "when": "Week 1",
+      "title": "Plan",
+      "text": "Moodboard, shot list or sitemap, sent for your sign-off."
+    },
+    {
+      "when": "Week 1–3",
+      "title": "Make",
+      "text": "Shoot, record, build or write, with previews along the way."
+    },
+    {
+      "when": "Final",
+      "title": "Deliver",
+      "text": "Files in every format you need, plus two rounds of revisions."
+    }
+  ],
+  "journal_title": "Notes from behind the lens",
+  "journal_intro": "Travel diaries, gear talk and the occasional rant about bad kerning.",
+  "gallery_intro": "Each collection is one idea, photographed over months. Pick one.",
+  "about_title": "One person behind the camera, the edit and the website.",
+  "about_photo": "",
+  "about_text": "Dollar Productions is my studio. I started with a camera and a travel bag, and kept adding crafts because clients kept asking \"can you also…\".\n\nToday the photos are the heart of it, and the rest is how I help brands use them.",
+  "about_list": [
+    {
+      "name": "Photography",
+      "detail": "Portraits, products, events, travel"
+    },
+    {
+      "name": "Videography",
+      "detail": "Brand films, reels, events"
+    },
+    {
+      "name": "Music",
+      "detail": "Scores, jingles, sound design"
+    },
+    {
+      "name": "Web design",
+      "detail": "Portfolio and brand websites"
+    },
+    {
+      "name": "Writing",
+      "detail": "Copy, captions, scripts"
+    }
+  ],
+  "contact_text": "Commissions, prints, collaborations or just a chai recommendation. I reply within a day.",
+  "email": "hello@dollarproductions.in",
+  "instagram": "dollarproductions",
+  "youtube": "",
+  "location": "India · travels for shoots",
+  "form_endpoint": ""
+}

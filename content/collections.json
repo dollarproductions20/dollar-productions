@@ -1,0 +1,263 @@
+{
+  "collections": [
+    {
+      "id": "chai",
+      "name": "Chai",
+      "note": "Steam, glass tumblers and roadside stalls. Small cups, long conversations.",
+      "tone": "#8A5A2B",
+      "tone_dark": "#2A1A0E",
+      "photos": [
+        {
+          "src": "",
+          "caption": "Morning cutting chai",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "The kettle that never cools",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Two glasses, no hurry",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Elaichi and ginger",
+          "ratio": 1
+        },
+        {
+          "src": "",
+          "caption": "Stall at 6 a.m.",
+          "ratio": 0.67
+        },
+        {
+          "src": "",
+          "caption": "Steam against the light",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Hands that pour",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Biscuits on the side",
+          "ratio": 1
+        },
+        {
+          "src": "",
+          "caption": "Last cup before the bus",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Empty glass, full table",
+          "ratio": 0.8
+        }
+      ]
+    },
+    {
+      "id": "rain",
+      "name": "Rain",
+      "note": "Monsoon streets, wet windows and the city in blue-grey.",
+      "tone": "#3E5866",
+      "tone_dark": "#121B20",
+      "photos": [
+        {
+          "src": "",
+          "caption": "First rain of June",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Window, 4 p.m.",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Umbrella crossing",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Puddle reflections",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Drops on a leaf",
+          "ratio": 1
+        },
+        {
+          "src": "",
+          "caption": "Bus stop wait",
+          "ratio": 0.67
+        },
+        {
+          "src": "",
+          "caption": "Flooded lane",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "After the storm",
+          "ratio": 0.8
+        }
+      ]
+    },
+    {
+      "id": "streets",
+      "name": "Streets",
+      "note": "Markets, alleys and strangers caught mid-step.",
+      "tone": "#5B5346",
+      "tone_dark": "#1A1814",
+      "photos": [
+        {
+          "src": "",
+          "caption": "Flower market",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Narrow alley",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Shadow play",
+          "ratio": 1
+        },
+        {
+          "src": "",
+          "caption": "Cycle rickshaw",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Night bazaar",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Old door",
+          "ratio": 0.67
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "note": "Roads, mountains and the places in between.",
+      "tone": "#4D5E45",
+      "tone_dark": "#141A12",
+      "photos": [
+        {
+          "src": "",
+          "caption": "Road to the hills",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Prayer flags",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Valley at dawn",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Train window",
+          "ratio": 1
+        },
+        {
+          "src": "",
+          "caption": "Fort steps",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Coastline",
+          "ratio": 1.5
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "name": "People",
+      "note": "Portraits of friends, clients and people met on the way.",
+      "tone": "#6B4B4F",
+      "tone_dark": "#1D1416",
+      "photos": [
+        {
+          "src": "",
+          "caption": "Studio portrait",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Window light",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "The musician",
+          "ratio": 1
+        },
+        {
+          "src": "",
+          "caption": "Grandmother",
+          "ratio": 0.67
+        },
+        {
+          "src": "",
+          "caption": "Laugh, unposed",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Crew on set",
+          "ratio": 1.5
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "name": "Night",
+      "note": "Neon, headlights and long exposures after dark.",
+      "tone": "#3B3557",
+      "tone_dark": "#0F0D18",
+      "photos": [
+        {
+          "src": "",
+          "caption": "Light trails",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Neon tea shop",
+          "ratio": 0.8
+        },
+        {
+          "src": "",
+          "caption": "Moon over the roof",
+          "ratio": 1
+        },
+        {
+          "src": "",
+          "caption": "Empty highway",
+          "ratio": 1.5
+        },
+        {
+          "src": "",
+          "caption": "Late show",
+          "ratio": 0.8
+        }
+      ]
+    }
+  ]
+}
