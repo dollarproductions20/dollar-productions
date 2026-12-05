@@ -1,0 +1,34 @@
+{
+  "videos": [
+    {
+      "title": "Your showreel goes here",
+      "url": "",
+      "category": "Film",
+      "caption": "Paste a YouTube or Vimeo link in the admin panel and this turns into a player.",
+      "shape": "auto",
+      "file": "",
+      "thumb": "",
+      "hidden": false
+    },
+    {
+      "title": "First reel",
+      "url": "",
+      "category": "Reel",
+      "caption": "Instagram Reel or YouTube Shorts link.",
+      "shape": "vertical",
+      "file": "",
+      "thumb": "",
+      "hidden": false
+    },
+    {
+      "title": "Second reel",
+      "url": "",
+      "category": "Reel",
+      "caption": "",
+      "shape": "vertical",
+      "file": "",
+      "thumb": "",
+      "hidden": false
+    }
+  ]
+}
