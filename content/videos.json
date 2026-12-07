@@ -1,32 +1,42 @@
 {
   "videos": [
     {
-      "title": "Your showreel goes here",
+      "title": "KOZHIKODE",
+      "url": "https://www.instagram.com/reel/C12Vt2EPQAv/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "file": "",
+      "shape": "vertical",
+      "category": "Film",
+      "caption": "Travel as much as you can..",
+      "thumb": "",
+      "hidden": false
+    },
+    {
+      "title": "Kolukkumala 2020",
       "url": "",
+      "file": "",
+      "shape": "auto",
       "category": "Film",
       "caption": "Paste a YouTube or Vimeo link in the admin panel and this turns into a player.",
-      "shape": "auto",
-      "file": "",
       "thumb": "",
       "hidden": false
     },
     {
       "title": "First reel",
       "url": "",
+      "file": "",
+      "shape": "vertical",
       "category": "Reel",
       "caption": "Instagram Reel or YouTube Shorts link.",
-      "shape": "vertical",
-      "file": "",
       "thumb": "",
       "hidden": false
     },
     {
       "title": "Second reel",
       "url": "",
+      "file": "",
+      "shape": "vertical",
       "category": "Reel",
       "caption": "",
-      "shape": "vertical",
-      "file": "",
       "thumb": "",
       "hidden": false
     }
