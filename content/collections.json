@@ -98,23 +98,23 @@
     {
       "name": "Travel",
       "id": "travel",
-      "note": "Roads, mountains and the places in between.",
+      "note": "TraWELL",
       "cover": "/images/uploads/IMG_5475.webp",
       "photos": [
         {
-          "src": "",
+          "src": "/images/uploads/IMG_2122.webp",
+          "caption": "Valley at dawn",
+          "ratio": 1.5
+        },
+        {
+          "src": "/images/uploads/IMG_3770.webp",
           "caption": "Road to the hills",
           "ratio": 1.5
         },
         {
-          "src": "",
+          "src": "/images/uploads/IMG_2478.webp",
           "caption": "Prayer flags",
           "ratio": 0.8
-        },
-        {
-          "src": "",
-          "caption": "Valley at dawn",
-          "ratio": 1.5
         },
         {
           "src": "",
