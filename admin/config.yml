@@ -87,6 +87,44 @@ collections:
               - { name: tone, label: Placeholder colour (light), widget: color, required: false, hint: "Only shows while a photo is missing" }
               - { name: tone_dark, label: Placeholder colour (dark), widget: color, required: false }
 
+  # ---------------- VIDEOS & REELS ----------------
+  - name: videos
+    label: Videos & reels
+    icon: movie
+    files:
+      - name: videos
+        label: All videos
+        file: content/videos.json
+        format: json
+        fields:
+          - name: videos
+            label: Videos
+            label_singular: Video
+            widget: list
+            add_to_top: true
+            summary: "{{fields.category}} · {{fields.title}}"
+            hint: "Wide videos show under Films, vertical ones (Reels, Shorts) under Reels. Drag to reorder: the top 2 films and top 4 reels also appear on the home page."
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: url, label: Video link, widget: string, required: false, hint: "Paste a YouTube, YouTube Shorts, Vimeo or Instagram Reel link. Easiest option, no size limit." }
+              - name: file
+                label: "OR upload a small MP4 (under 20 MB)"
+                widget: file
+                required: false
+                accept: video/mp4,video/webm
+                media_folder: /videos
+                public_folder: /videos
+                hint: "Only for short clips. Big files make the free site slow, so put long films on YouTube and paste the link instead."
+                media_libraries:
+                  default:
+                    config:
+                      max_file_size: 20971520
+              - { name: shape, label: Shape, widget: select, default: auto, options: [{ label: "Auto (Reels and Shorts become vertical)", value: auto }, { label: "Wide 16:9", value: wide }, { label: "Vertical 9:16", value: vertical }] }
+              - { name: category, label: Category, widget: select, options: [Film, Reel, Travel, Music video, Event, Brand, Behind the scenes], default: Film }
+              - { name: caption, label: Short caption, widget: text, required: false }
+              - { name: thumb, label: "Cover image (optional, YouTube makes its own)", widget: image, required: false }
+              - { name: hidden, label: Hide this video, widget: boolean, default: false, required: false }
+
   # ---------------- SERVICES ----------------
   - name: services
     label: Services
@@ -152,6 +190,8 @@ collections:
           - { name: journal_title, label: "Journal page · headline", widget: string }
           - { name: journal_intro, label: "Journal page · intro", widget: text }
           - { name: gallery_intro, label: "Gallery page · intro", widget: text }
+          - { name: videos_title, label: "Videos page · headline", widget: string, required: false }
+          - { name: videos_intro, label: "Videos page · intro", widget: text, required: false }
           - { name: about_title, label: "About · headline", widget: string }
           - { name: about_photo, label: "About · your portrait", widget: image, required: false }
           - { name: about_text, label: "About · your story (blank line = new paragraph)", widget: text }
