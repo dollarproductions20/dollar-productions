@@ -96,50 +96,10 @@
       "tone_dark": "#121B20"
     },
     {
-      "name": "Streets",
-      "id": "streets",
-      "note": "Markets, alleys and strangers caught mid-step.",
-      "cover": "",
-      "photos": [
-        {
-          "src": "",
-          "caption": "Flower market",
-          "ratio": 0.8
-        },
-        {
-          "src": "",
-          "caption": "Narrow alley",
-          "ratio": 1.5
-        },
-        {
-          "src": "",
-          "caption": "Shadow play",
-          "ratio": 1
-        },
-        {
-          "src": "",
-          "caption": "Cycle rickshaw",
-          "ratio": 0.8
-        },
-        {
-          "src": "",
-          "caption": "Night bazaar",
-          "ratio": 1.5
-        },
-        {
-          "src": "",
-          "caption": "Old door",
-          "ratio": 0.67
-        }
-      ],
-      "tone": "#5B5346",
-      "tone_dark": "#1A1814"
-    },
-    {
       "name": "Travel",
       "id": "travel",
       "note": "Roads, mountains and the places in between.",
-      "cover": "",
+      "cover": "/images/uploads/IMG_5475.webp",
       "photos": [
         {
           "src": "",
